@@ -1,0 +1,9 @@
+# /data enthält personenbezogene Vertragsdaten — Inhalt niemals versionieren,
+# nur die leeren Ordner (.gitkeep) bleiben im Repository.
+data/**
+!data/*/
+!data/*/.gitkeep
+
+docker/.env
+.ipynb_checkpoints/
+__pycache__/
